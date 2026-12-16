@@ -1,8 +1,8 @@
 # Peron Terakhir: Kereta Jam Sebelas
 
-![make.fun competition](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)
-![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/slowwilly20/spot-difference-r2-01/rank.svg)
-![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/slowwilly20/spot-difference-r2-01/reward.svg)
+[![make.fun · best-spot-the-difference-game-20261216-0400](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/slowwilly20/spot-difference-r2-01/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/slowwilly20/spot-difference-r2-01/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
 
 A spot-the-difference game at a small Indonesian railway station at sunset. The eleven
 o'clock train — the last one of the evening — is standing at the platform, and the two
